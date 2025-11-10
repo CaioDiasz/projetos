@@ -1,0 +1,4 @@
+[
+  {"device_id":"Celular", "etapa":"coleta", "local":"são paulo", "serial":"9090", "data_hora":"07/11/2025 20:15:42", "hash_anterior":0, "hash_atual":217258186},
+  {"device_id":"Celular", "etapa":"triagem", "local":"sao paulo", "serial":"9090", "data_hora":"07/11/2025 20:17:27", "hash_anterior":217258186, "hash_atual":273467585}
+]
